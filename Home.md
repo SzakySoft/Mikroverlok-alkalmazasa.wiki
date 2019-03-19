@@ -1,0 +1,1 @@
+# Üdvözöllek a Mikrovezélők alaklmazása tantárgy wiki oldalán.
